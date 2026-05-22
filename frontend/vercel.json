@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install && npm install --prefix ../backend",
+  "regions": ["iad1"],
+  "functions": {
+    "src/app/api/chat/stream/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
